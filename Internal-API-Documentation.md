@@ -21,6 +21,8 @@ The sendmail endpoint is capable of issuing a verification token and sends it to
 
 `400 Bad Response` if Malformed JSON. Check JSON properties if its right.
 
+`403 Forbidden` if invalid Token.
+
 `500 Internal Server Error` if Something went wrong.
 
 ## `/verify` endpoint
