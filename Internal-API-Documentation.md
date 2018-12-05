@@ -52,7 +52,7 @@ Parsing the URL parameters is entirely up for the REST-side and this only handle
 
 _Method: POST_
 
-This uses [Virustotal](https://virustotal.com) from Alphabet Inc. To scan Download URLs for malware.
+This uses [Virustotal](https://virustotal.com) from Alphabet Inc. to scan Download URLs for malware.
 
 Be reminded this is supposed to be POSTed at, and REST is responsible for sending the payload to analyze.
 
@@ -64,7 +64,7 @@ Be reminded this is supposed to be POSTed at, and REST is responsible for sendin
 ### Returns
 
 `200 OK` if the it all went well.
-  - However, REST should observe the `is_bad` boolean field from the Response. if its `true`, inform to frontend immediately.
+  - However, REST should observe the `is_bad` boolean field from the JSON Response. if its `true`, inform to frontend immediately.
 
 `429 Ratelimited` if responses exceeded Virustotal's per-minute ratelimit.
 
