@@ -29,7 +29,7 @@ _Method: POST_
 
 This verifies the token from the token in the URL parameters on the link sent from `/sendmail`.
 
-Parsing the URL parameters is entirely up for the REST-side and this only handles the JSON response.
+Parsing the URL parameters has to be passed on POST.
 
 ### JSON properties
 | Property  | Description  |
