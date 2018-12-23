@@ -39,7 +39,7 @@ URL parameters has to be passed on POST from the public REST.
 
 ### Returns
 
-`200 OK` if the token is correct, REST shall now verify user.
+`200 OK` if the token is correct, public REST shall now verify user.
 
 `410 Gone` if the token is valid but has expired.
 
