@@ -29,9 +29,9 @@ _Method: POST_
 
 This verifies the token from the token in the URL parameters on the link sent from `/sendmail`.
 
-Parsing the URL parameters has to be passed on POST.
+URL parameters has to be passed on POST from the public REST.
 
-### JSON properties
+### URL Encoded properties
 | Property  | Description  |
 |---|---|
 | `email`  | The email from the URL in Parameters  | 
