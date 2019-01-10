@@ -1,11 +1,5 @@
 This page contains all the routes available to regular users that require authentication.
-> NOTE: Authentication is done by submitting the following data in your POST request:
-> ```json
->{
->    "id": "my_user_id",
->    "password": "my_password"
->}
->```
+> NOTE: Authentication is done by having an `Authentication` header with a valid token, or with a `Authentication` cookie with a valid token.
 > Incorrect information will return a `403 FORBIDDEN`
 
 ### Mods
