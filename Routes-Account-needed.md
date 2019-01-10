@@ -1,5 +1,5 @@
 This page contains all the routes available to regular users that require authentication.
-> NOTE: Authentication is done by having an `Authentication` header with a valid token, or with a `Authentication` cookie with a valid token.
+> NOTE: Authentication is done by having an `Authentication` header with a valid token, or with a `Authentication` cookie with a valid token.  
 > Incorrect information will return a `403 FORBIDDEN`
 
 ### Mods
